@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Borobudur batu demi batu</title>
+<meta name="claude:search" content="Situs interaktif berbahasa Indonesia tentang Candi Borobudur. Pengunjung menggulir untuk membangun candi dalam 3D dari bukit kosong, mengurai lapisannya, berjalan naik dari gerbang timur ke teras stupa, melihat enam sikap tangan arca, dan menggeser tanggal untuk melihat matahari terbit di sekitar Gunung Merapi. Model 3D warisan dunia, sejarah interaktif, scrollytelling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gulir untuk membangun Candi Borobudur dari bukit kosong, lalu berjalan naik ke puncaknya.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Eczar:wght@400..800&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lewati" href="#proses">Lewati ke isi</a>
+<div id="langit" aria-hidden="true"></div>
+<div id="besar" aria-hidden="true"><span>Borobudur</span></div>
+<canvas id="kanvas" role="img" aria-label="Model 3D Candi Borobudur dengan Gunung Merapi dan Merbabu di belakangnya."></canvas>
+
+<header id="kepala">
+  <a class="logo" href="#awal">Borobudur</a>
+  <nav aria-label="Utama"><a href="#proses">Pembangunan</a><a href="#lapisan">Lapisan</a><a href="#jalan">Jalan naik</a><a href="#mudra">Mudra</a><a href="#matahari">Matahari</a><a href="#data">Data</a></nav>
+  <details id="menu"><summary>Menu</summary><div><a href="#proses">Pembangunan</a><a href="#lapisan">Lapisan</a><a href="#jalan">Jalan naik</a><a href="#mudra">Mudra</a><a href="#matahari">Matahari</a><a href="#data">Data</a></div></details>
+</header>
+
+<main id="utama">
+
+<section id="awal">
+  <div class="pita"><div class="dalam dua">
+    <div><h1>Borobudur, batu demi batu</h1>
+    <p>Candi Buddha terbesar di dunia, disusun ulang dari bukit kosong. Gulir untuk membangunnya, lalu berjalan naik sampai ke puncak.</p>
+    <p id="status" role="status">Menyiapkan model 3D</p></div>
+    <p class="baris"><button class="tombol" id="putarBangun" type="button">Putar pembangunannya</button><a class="taut" href="#jalan">Jalan naik ke puncak</a></p>
+  </div></div>
+</section>
+
+<section id="proses" class="cerita" aria-label="Sejarah pembangunan">
+  <div class="pita">
+    <div id="ukur"><p>Tahun <b id="tahun">780</b></p><div id="garis"><i></i></div><button type="button" id="jeda">Putar</button></div>
+    <div class="tumpuk">
+      <article class="dalam tiga"><h2>Sebuah bukit di Dataran Kedu</h2><p>Borobudur tidak berongga. Sebuah bukit alam dipangkas dan diurug bertingkat, lalu batu disusun menyelimutinya. Pembangunannya diperkirakan mulai sekitar tahun 780, pada masa wangsa Sailendra.</p><p class="fakta"><b>265 m</b>di atas permukaan laut</p></article>
+      <article class="dalam tiga"><h2>Kaki yang disembunyikan</h2><p>Dinding kaki yang pertama berukir 160 panel tentang sebab dan akibat. Lalu batu tambahan disusun di depannya, mungkin untuk mencegah bangunan melorot. Panel itu baru ditemukan lagi tahun 1885.</p><p class="fakta"><b>13.000 m³</b>batu tambahan</p></article>
+      <article class="dalam tiga"><h2>Empat lorong cerita</h2><p>Lorong mengelilingi candi di empat tingkat. Peziarah berjalan searah jarum jam, dengan candi selalu di sebelah kanan, sambil membaca relief di kedua dindingnya.</p><p class="fakta"><b>1.460</b>panel cerita di seluruh candi</p></article>
+      <article class="dalam tiga"><h2>Arca di setiap relung</h2><p>Lima baris relung berisi 104, 104, 88, 72, dan 64 arca Buddha. Semuanya menghadap keluar, dan sikap tangannya berbeda di tiap penjuru.</p><p class="fakta"><b>432</b>arca di langkan persegi</p></article>
+      <article class="dalam tiga"><h2>Stupa berlubang</h2><p>Di atas, relief berhenti dan bentuknya menjadi bundar. Stupa di dua teras pertama berlubang belah ketupat, di teras teratas berlubang persegi. Di dalam masing-masing duduk satu arca.</p><p class="fakta"><b>32, 24, 16</b>stupa di tiga teras bundar</p></article>
+      <article class="dalam tiga"><h2>Stupa induk</h2><p>Stupa tertutup di puncak menjadi pusat bangunan, selesai sekitar tahun 825 sampai 833. Payung batu di pucuknya tidak terpasang lagi, sehingga tingginya kini sekitar 35 meter.</p><p class="fakta"><b>9,9 m</b>garis tengah stupa induk</p></article>
+      <article class="dalam tiga"><h2>Ditinggalkan, lalu ditemukan</h2><p>Berabad-abad candi ini tertutup abu dan semak. Tahun 1814 Raffles mendengar kabarnya dan mengutus Cornelius. Sekitar 200 orang membersihkannya selama dua bulan.</p><p class="fakta"><b>1814</b>candi mulai dibersihkan</p></article>
+      <article class="dalam tiga"><h2>Dibongkar, lalu disusun lagi</h2><p>Pada pemugaran 1975 sampai 1982, teras perseginya dibongkar. Batunya didata dan dibersihkan, saluran air dipasang, lalu semuanya dikembalikan ke tempat semula.</p><p class="fakta"><b>1 juta</b>lebih batu dipindahkan</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="lapisan" class="alat">
+  <div id="label" aria-hidden="true"></div>
+  <div class="pita"><div class="dalam dua">
+    <div><h2>Tiga alam di atas satu bukit</h2><div class="pilih" id="pilihLapis" role="group" aria-label="Pilih lapisan"></div></div>
+    <div id="rincian" aria-live="polite"></div>
+  </div></div>
+</section>
+
+<section id="jalan" class="cerita" aria-label="Berjalan naik">
+  <div class="pita">
+    <div class="tumpuk">
+      <article class="dalam dua"><h2>Masuk dari gerbang timur</h2><p>Peziarah mulai dari sisi timur. Kepala kala menjaga setiap gerbang, dan 32 singa batu menjaga jalan naiknya.</p></article>
+      <article class="dalam dua"><h2>Lorong pertama</h2><p>Di dinding sebelah kanan, 120 panel Lalitawistara menceritakan hidup Buddha. Deretan di bawahnya berisi kisah Jataka dan Awadana. Relief di model ini digambar ulang dan hanya meniru temanya.</p></article>
+      <article class="dalam dua"><h2>Tangga selatan</h2><p>Tangga ada di keempat sisi dan menembus semua lorong. Dari 2.033 bidang anak tangga, hampir separuhnya sudah aus parah oleh langkah kaki.</p></article>
+      <article class="dalam dua"><h2>Keluar ke ruang terbuka</h2><p>Dinding dan cerita hilang, diganti langit dan stupa. Perubahan ini disengaja: dari alam rupa menuju alam tanpa rupa.</p></article>
+      <article class="dalam dua"><h2>Fajar di atas Merapi</h2><p>Gunung di depanmu diletakkan sesuai arah, jarak, dan tinggi sebenarnya. Merapi 28 kilometer di timur, Merbabu di sebelah kirinya.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="mudra" class="alat">
+  <div class="pita"><div class="dalam dua">
+    <div><h2>Enam sikap tangan</h2><div class="pilih" id="pilihMudra" role="group" aria-label="Pilih mudra"></div></div>
+    <div id="artiMudra" aria-live="polite"></div>
+  </div></div>
+</section>
+
+<section id="matahari" class="alat">
+  <div id="puncak" aria-hidden="true"></div>
+  <div class="pita"><div class="dalam dua">
+    <div><h2>Di mana matahari terbit hari itu?</h2><p id="terbit" aria-live="polite"></p><div class="pilih" id="pilihHari" role="group" aria-label="Pilih tanggal"></div></div>
+    <div class="geser">
+      <label for="fHari">Tanggal <b id="nHari"></b></label><input type="range" id="fHari" min="1" max="365" step="1" value="123">
+      <label for="fJam">Jam <b id="nJam"></b></label><input type="range" id="fJam" min="5" max="18.5" step="0.05" value="6.2">
+    </div>
+  </div></div>
+</section>
+
+<section id="data">
+  <div class="isi">
+    <div><h2>Cerita apa saja yang dipahat?</h2>
+      <p>Dari 2.672 panel relief, 1.460 berisi cerita dan 1.212 hiasan. Yang paling banyak adalah kisah kelahiran lampau Buddha.</p>
+      <div id="batang"></div></div>
+    <div><h2>Yang pasti dan yang diperkirakan</h2>
+      <p>Model ini disusun dari angka terbitan, tetapi tidak semua ukuran tersedia. Ini batasnya.</p>
+      <h3>Mengikuti sumber</h3>
+      <ul><li>Denah 123 × 123 m, kaki 4 m, puncak sekitar 35 m</li><li>504 arca dengan mudra menurut arah</li><li>72 stupa berlubang dan bentuk lubangnya</li><li>Posisi matahari serta arah dan tinggi gunung</li></ul>
+      <h3>Perkiraanku</h3>
+      <ul><li>Lebar dan tinggi tiap teras dan lorong</li><li>Ukuran arca, gerbang, dan stupa kecil</li><li>Gambar relief dan bentuk ukirannya</li><li>Urutan pembangunan, yang disederhanakan</li></ul></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="isi">
+  <p class="besar">Borobudur</p>
+  <div><h3>Sumber angka</h3>
+    <p><a href="https://en.wikipedia.org/wiki/Borobudur">Wikipedia bahasa Inggris</a>, <a href="https://id.wikipedia.org/wiki/Borobudur">Wikipedia bahasa Indonesia</a>, <a href="https://www.thehistoryofart.org/architecture/landmarks/borobudur/">The History of Art</a>, <a href="https://www.universalis.fr/encyclopedie/borobudur-barabudur/2-l-architecture-et-la-sculpture/">Encyclopædia Universalis</a>, <a href="https://www.detik.com/properti/review-properti/d-7032241/membedah-arsitektur-candi-borobudur-yang-dibangun-tanpa-semen-ternyata-ini-rahasianya">detikProperti</a>, dan <a href="https://regional.kompas.com/read/2023/10/17/231014978/bagian-bagian-candi-borobudur-tingkatan-stupa-relief-dan-arca?page=all">Kompas</a>. Tahun pembangunan mengikuti perkiraan Jacques Dumarçay; sumber lain bisa berbeda.</p>
+    <p>Situs ini contoh desain dan bukan situs resmi pengelola Borobudur.</p></div>
+</div></footer>
+
+<!-- Three.js: bila sumber pertama gagal, coba dua sumber cadangan. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<script>window.THREE || document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"><\/script>')</script>
+<script>window.THREE || document.write('<script src="https://unpkg.com/three@0.160.0/build/three.min.js"><\/script>')</script>
+<script src="relief.js"></script>
+<script src="arca.js"></script>
+<script src="candi.js"></script>
+<script src="alur.js"></script>
+</body>
+</html>
